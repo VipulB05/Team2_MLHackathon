@@ -2,6 +2,17 @@
 
 ## Team 2 - ML Hackathon Submission
 
+**Team Members:**
+- Vipul B
+- Sruthi M
+- Smrithi S
+- Yashas J
+
+**Course:** UE23CS352A Machine Learning Hackathon  
+**Department:** AIML
+
+---
+
 A hybrid intelligent Hangman assistant combining **Hidden Markov Models (HMM)** with **Deep Q-Network (DQN) Reinforcement Learning** to solve Hangman puzzles with maximum efficiency.
 
 ---
@@ -323,17 +334,6 @@ pip install numpy torch
 # Or with CUDA support:
 pip install torch --index-url https://download.pytorch.org/whl/cu118
 ```
-
----
-
-## Team Information
-
-- **Team 2** - UE23CS352A Machine Learning Hackathon
-- Department of AIML
-- Vipul B
-- Sruthi M
-- Smrithi S
-- Yashas J
 
 ---
 
