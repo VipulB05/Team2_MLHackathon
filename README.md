@@ -3,10 +3,10 @@
 ## Team 2 - ML Hackathon Submission
 
 **Team Members:**
-- Vipul B
-- Sruthi M
-- Smrithi S
-- Yashas J
+- Vipul B : PES1UG23AM351
+- Sruthi M : PES1UG23AM318
+- Smrithi S : PES1UG23AM307
+- Yashas J : PES1UG23AM357
 
 **Course:** UE23CS352A Machine Learning Hackathon  
 **Department:** AIML
